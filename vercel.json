@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/index.php", "destination": "/", "permanent": true },
+    { "source": "/:page(about|makhana|haldi|makhana-processing|haldi-processing|kasturi-haldi-processing|management|documents|gallery|enquiry|contact).php", "destination": "/:page/", "permanent": true },
+    { "source": "/:page(shop|details|product-details|shop-details).php", "destination": "/makhana/", "permanent": true }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+
+# local / generated
+.claude/
+*.tsbuildinfo
+.env*
+!.env.example

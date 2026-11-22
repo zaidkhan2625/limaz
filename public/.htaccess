@@ -1,0 +1,16 @@
+# Old PHP page addresses -> new pages (keeps Google links and old bookmarks working)
+RewriteEngine On
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^about\.php$ /about/ [R=301,L]
+RewriteRule ^makhana\.php$ /makhana/ [R=301,L]
+RewriteRule ^haldi\.php$ /haldi/ [R=301,L]
+RewriteRule ^makhana-processing\.php$ /makhana-processing/ [R=301,L]
+RewriteRule ^haldi-processing\.php$ /haldi-processing/ [R=301,L]
+RewriteRule ^kasturi-haldi-processing\.php$ /kasturi-haldi-processing/ [R=301,L]
+RewriteRule ^management\.php$ /management/ [R=301,L]
+RewriteRule ^documents\.php$ /documents/ [R=301,L]
+RewriteRule ^gallery\.php$ /gallery/ [R=301,L]
+RewriteRule ^enquiry\.php$ /enquiry/ [R=301,L]
+RewriteRule ^contact\.php$ /contact/ [R=301,L]
+RewriteRule ^(shop|details|product-details|shop-details|makhana[0-9])\.php$ /makhana/ [R=301,L]
+ErrorDocument 404 /404.html
