@@ -690,3 +690,44 @@ a.member:hover .member-more { color: var(--gold-dark); }
 .process-list p { color: var(--muted); line-height: 1.75; }
 .process-list strong { color: var(--green-dark); }
 @media (max-width: 560px) { .process-list { padding: 24px 20px; } }
+
+/* ===================== extra motion (all disabled for prefers-reduced-motion) ===================== */
+
+/* scroll progress bar (components/ScrollProgress.tsx) */
+.scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 1100; transform-origin: 0 50%; background: linear-gradient(90deg, var(--gold), #f6c453, #8fbf6a); box-shadow: 0 0 10px rgba(227,162,26,0.6); pointer-events: none; }
+
+/* hero: slow "Ken Burns" zoom on the active photo. ::after inherits the slide's photo and sits under the
+   dark overlay (::before) and the text, so only the picture moves. */
+.slide { isolation: isolate; }
+.slide::after { content: ""; position: absolute; inset: 0; z-index: -1; background: inherit; transform: scale(1); }
+.slide::before { z-index: 0; }
+.slide .container { z-index: 1; }
+.slide.active::after { animation: kenburns 9s ease-out both; }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
+
+/* product photos: a light sweep across the image on hover */
+.card .img { position: relative; }
+.card .img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.45) 50%, transparent 70%); transform: translateX(-120%); pointer-events: none; }
+.card:hover .img::after { transition: transform 0.9s ease; transform: translateX(120%); }
+
+/* gold buttons + header CTA: a shimmer passes over them every few seconds */
+.btn-gold, .lz-cta { position: relative; overflow: hidden; isolation: isolate; }
+.btn-gold::after, .lz-cta::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: -1; background: linear-gradient(100deg, transparent, rgba(255,255,255,0.4), transparent); transform: skewX(-20deg); animation: shimmer 4.5s ease-in-out infinite; pointer-events: none; }
+@keyframes shimmer { 0%, 60% { left: -60%; } 100% { left: 130%; } }
+
+/* section titles: a gold underline draws itself as the heading scrolls into view
+   (scroll-driven CSS; browsers without support simply show the line) */
+.section-head h2::after { content: ""; display: block; width: 64px; height: 3px; margin: 14px auto 0; border-radius: 3px; background: linear-gradient(90deg, var(--gold), #8fbf6a); }
+@supports (animation-timeline: view()) {
+  .section-head h2::after { transform-origin: center; animation: draw-line linear both; animation-timeline: view(); animation-range: entry 10% cover 35%; }
+}
+@keyframes draw-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* floating WhatsApp button: soft pulsing ring */
+.wa::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366; animation: wa-ring 2.4s ease-out infinite; pointer-events: none; }
+@keyframes wa-ring { from { transform: scale(1); opacity: 0.8; } to { transform: scale(1.6); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .slide.active::after, .btn-gold::after, .lz-cta::after, .wa::before, .section-head h2::after { animation: none; }
+  .card:hover .img::after { transition: none; transform: translateX(-120%); }
+}

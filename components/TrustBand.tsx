@@ -12,7 +12,7 @@ const BOTTOM_ARC = "M 30,100 A 70,70 0 0 0 170,100";
 
 const ink = { organic: "#1f4d2b", fssai: "#1d2f7a", pure: "#1f4d2b" } as const;
 const ringText = {
-  organic: ["CERTIFIED ORGANIC", "FARM FRESH HARVEST"],
+  organic: ["NATURALLY GROWN", "FARM FRESH HARVEST"],
   fssai: ["FOOD SAFETY LICENSED", "GOVT. OF INDIA"],
   pure: ["LAB TESTED PURITY", "NO CHEMICALS · NO ADDITIVES"],
 } as const;

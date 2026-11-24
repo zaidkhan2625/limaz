@@ -1,6 +1,6 @@
 import { PageBanner, ProductGrid } from "@/components/Blocks";
 import { haldiProducts } from "@/lib/site";
-export const metadata = { title: "Turmeric (Haldi) Products", description: "Turmeric Powder, Kasturi Turmeric, Organic Turmeric, Turmeric Finger and Roots from Limaz Enterprises." };
+export const metadata = { title: "Turmeric (Haldi) Products", description: "Turmeric Powder, Kasturi Turmeric, Natural Turmeric, Turmeric Finger and Roots from Limaz Enterprises." };
 export default function Haldi() {
   return (
     <>

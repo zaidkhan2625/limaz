@@ -18,7 +18,7 @@ export default function HeroSlider() {
       {heroSlides.map((s, k) => (
         <div key={k} className={`slide ${k === i ? "active" : ""}`} style={{ backgroundImage: `url(${s.image})` }} aria-hidden={k !== i}>
           <div className="container">
-            <span className="eyebrow">100% Organic · Katihar, Bihar</span>
+            <span className="eyebrow">100% Natural · Katihar, Bihar</span>
             {k === 0 ? <h1>{s.title}</h1> : <h2 className="h1">{s.title}</h2>}
             <p>{s.text}</p>
             <div className="btns">

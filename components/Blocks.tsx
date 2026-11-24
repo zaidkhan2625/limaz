@@ -52,7 +52,7 @@ export function AboutIntro({ full = false }: { full?: boolean }) {
           integrity as well as relentless pursuit of perfection. The best Makhana from Katihar in Bihar is what you should
           expect from us.
         </p>
-        <div className="badge">🌿 100% Organic Products</div>
+        <div className="badge">🌿 100% Natural Products</div>
         {full && (
           <ul className="check-list">
             <li>Loose Makhana</li><li>Makhana Flake</li><li>Round Phool Makhana</li><li>Raw Fox Nuts</li>

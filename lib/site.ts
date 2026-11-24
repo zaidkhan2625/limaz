@@ -90,7 +90,7 @@ export const featuredProducts: Product[] = [
   { name: "White Phool Makhana", desc: "Lotus seeds sourced from India with their original flavour, preserved with a salt compound.", image: `${IMG}/product-phool-makhana.png` },
   { name: "Kasturi Haldi", desc: "Aromatic wild turmeric, used as a cosmetic herb for centuries.", image: `${IMG}/product-kasturi-haldi.png` },
   { name: "White Fresh Fox Nuts", desc: "A premium product grown with traditional farming methods for an authentic taste.", image: `${IMG}/product-fox-nuts.png` },
-  { name: "Original Turmeric Powder", desc: "Fresh, pure, bright-yellow organic turmeric from our own farm.", image: `${IMG}/product-turmeric-powder.png` },
+  { name: "Original Turmeric Powder", desc: "Fresh, pure, bright-yellow natural turmeric from our own farm.", image: `${IMG}/product-turmeric-powder.png` },
 ];
 
 export const makhanaProducts: Product[] = [
@@ -217,16 +217,16 @@ export const haldiProducts: Product[] = [
     ],
   },
   {
-    name: "Organic Turmeric Powder",
+    name: "Natural Turmeric Powder",
     image: `${IMG}/haldi-organic-powder.png`,
     detail: [
-      "Limaz Organic Turmeric Powder comes from turmeric grown on our own farm in Katihar, Bihar, using traditional, natural farming practices. Every batch is harvested by hand, carefully cleaned, sun-dried and finely ground into a smooth, aromatic powder.",
+      "Limaz Natural Turmeric Powder comes from turmeric grown on our own farm in Katihar, Bihar, using traditional farming practices. Every batch is harvested by hand, carefully cleaned, sun-dried and finely ground into a smooth, aromatic powder.",
       "It is pure turmeric and nothing else: no artificial colour, no fillers and no added preservatives. Its rich colour and full flavour make it ideal for daily cooking, herbal drinks like haldi doodh and golden milk, and natural home care.",
     ],
     faqs: [
       { q: "What makes this turmeric powder special?", a: "It is grown on our own farm using traditional, natural farming practices and is processed in small batches, so you know exactly where it comes from." },
       { q: "Is anything added to the powder?", a: "No. It is 100% turmeric, with no artificial colour, fillers or added preservatives." },
-      { q: "How can I use Organic Turmeric Powder?", a: "Use it in curries, dals, soups, rice and pickles, stir it into warm milk for haldi doodh, or use it in home-made face packs." },
+      { q: "How can I use Natural Turmeric Powder?", a: "Use it in curries, dals, soups, rice and pickles, stir it into warm milk for haldi doodh, or use it in home-made face packs." },
       { q: "How should I store it?", a: "Store it in an airtight container in a cool, dry place away from direct sunlight to keep its colour and aroma." },
     ],
   },
@@ -303,8 +303,8 @@ export function findProduct(slug: string) {
 }
 
 export const certifications = [
-  // TODO: replace the organic subtitle with your certifying body and certificate number
-  { kind: "organic", title: "Certified Organic", sub: "Farm fresh harvest" },
+  // "kind" picks the badge artwork in TrustBand.tsx
+  { kind: "organic", title: "Naturally Grown", sub: "Farm fresh harvest" },
   { kind: "fssai", title: "FSSAI Licensed", sub: "Central Licensing Authority" },
   { kind: "pure", title: "100% Pure & Natural", sub: "No chemicals, no additives" },
 ] as const;
