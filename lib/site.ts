@@ -80,6 +80,14 @@ export const heroSlides = [
     cta: { label: "View Turmeric", href: "/haldi/" },
     makhana3d: false,
   },
+  {
+    title: "Kasturi Haldi, Wild Turmeric",
+    text: "Aromatic wild turmeric for radiant, natural skin. Pure, farm-grown and free from added colour.",
+    image: `${IMG}/banner-kasturi-haldi.png`,
+    cta: { label: "View Kasturi Haldi", href: "/products/kasturi-turmeric-powder/" },
+    makhana3d: false,
+    position: "78% center", // keeps the pouch in view when a narrow screen crops the sides
+  },
 ];
 
 export type Faq = { q: string; a: string };
